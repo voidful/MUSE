@@ -7,6 +7,8 @@ MUSE is a Python library for *multilingual word embeddings*, whose goal is to pr
 
 We include two methods, one *supervised* that uses a bilingual dictionary or identical character strings, and one *unsupervised* that does not use any parallel data (see [Word Translation without Parallel Data](https://arxiv.org/pdf/1710.04087.pdf) for more details).
 
+Compare the [supervised](supervised.py) and [unsupervised](unsupervised.py) paths using the same source and target language order. For [evaluation](evaluate.py), record dictionary coverage alongside accuracy so that out-of-vocabulary pairs are visible. [Demo notebook](demo.ipynb) · [Data](data)
+
 ## Dependencies
 * Python 2/3 with [NumPy](http://www.numpy.org/)/[SciPy](https://www.scipy.org/)
 * [PyTorch](http://pytorch.org/)
